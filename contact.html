@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Talk with HOMORA about buying or selling a home.">
+  <title>Contact | HOMORA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="HOMORA home"><span class="brand-mark">H</span><span>HOMORA</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation"><span></span><span></span></button>
+    <nav class="site-nav" id="primary-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="menu.html">Properties</a><a class="nav-contact" href="contact.html" aria-current="page">Let’s talk <span aria-hidden="true">↗</span></a></nav>
+  </header>
+  <main>
+    <section class="page-hero contact-hero"><p class="eyebrow"><span class="eyebrow-line"></span> WE’RE ALL EARS</p><h1>Tell us what<br><em>home means to you.</em></h1><p>Big plans, first questions, daydreams about a porch—we’d love to hear it all.</p></section>
+    <section class="contact-section section-wrap">
+      <div class="contact-details"><p class="eyebrow">LET’S MAKE A PLAN</p><h2>Good things start<br>with <em>hello.</em></h2><p>Whether you’re ready to make a move or just starting to wonder, we’re here for the conversation.</p><div class="contact-item"><span>GIVE US A CALL</span><a href="tel:+15035550148">(503) 555-0148</a></div><div class="contact-item"><span>SEND A NOTE</span><a href="mailto:hello@havenhouse.example">hello@havenhouse.example</a></div><div class="contact-item"><span>FIND OUR NEIGHBORHOOD</span><p>1208 SE Belmont Street<br>Portland, OR 97214</p></div></div>
+      <form class="contact-form">
+        <div class="form-row"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required placeholder="What should we call you?"></div>
+        <div class="form-row"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" required placeholder="you@example.com"></div>
+        <div class="form-row"><label for="interest">I’m interested in</label><select id="interest" name="interest" required><option value="" selected disabled>Choose one</option><option>Buying a home</option><option>Selling a home</option><option>Just saying hello</option></select></div>
+        <div class="form-row"><label for="message">A little more about it</label><textarea id="message" name="message" rows="4" required placeholder="Tell us what’s on your mind..."></textarea></div>
+        <button class="button button-dark" type="submit">Send your note <span aria-hidden="true">↗</span></button>
+        <p class="form-note">This is a static demo, so your note won’t actually be sent.</p>
+        <p class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer"><a class="brand footer-brand" href="index.html"><span class="brand-mark">H</span><span>HOMORA</span></a><p>spaces that moves you</p><div class="footer-bottom"><span>© <span data-year></span> HOMORA</span><nav aria-label="Footer navigation"><a href="about.html">About</a><a href="menu.html">Properties</a><a href="contact.html">Contact</a></nav><span>Made for finding your somewhere.</span></div></footer>
+</body>
+</html>
