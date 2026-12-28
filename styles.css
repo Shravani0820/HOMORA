@@ -1,11 +1,11 @@
 :root {
-  --ink: #20342c;
-  --deep: #294438;
-  --moss: #77876c;
-  --cream: #f7f5ef;
-  --paper: #fffefa;
-  --muted: #747a70;
-  --line: #dedfd6;
+  --ink: #101f33;
+  --deep: #12243a;
+  --moss: #c0a468;
+  --cream: #f8f4e8;
+  --paper: #fffdf7;
+  --muted: #667083;
+  --line: #ddd4bd;
   --serif: "Playfair Display", Georgia, serif;
   --sans: "DM Sans", Arial, sans-serif;
 }
