@@ -11,7 +11,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
     navigation.addEventListener("click", (event) => {
-      if (event.target instanceof HTMLAnchorElement && window.matchMedia("(max-width: 760px)").matches) {
+      if (event.target instanceof HTMLAnchorElement && window.matchMedia("(max-width: 900px)").matches) {
         menuToggle.setAttribute("aria-expanded", "false");
         menuToggle.setAttribute("aria-label", "Open navigation");
         navigation.classList.remove("is-open");

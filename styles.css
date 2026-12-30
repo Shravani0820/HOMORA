@@ -381,6 +381,18 @@ h2 { margin-bottom: 0; font-size: clamp(36px, 4vw, 52px); }
   .about-cta h2 { font-size: 48px; }
 }
 
+@media (min-width: 761px) and (max-width: 900px) {
+  .site-header { height: 70px; padding: 0 6%; }
+  .menu-toggle { width: 42px; height: 42px; padding: 11px; display: flex; flex-direction: column; justify-content: center; gap: 6px; border: 1px solid var(--line); background: transparent; }
+  .menu-toggle span { width: 18px; height: 1px; background: var(--ink); transition: transform .2s ease; }
+  .menu-toggle[aria-expanded="true"] span:first-child { transform: translateY(3.5px) rotate(45deg); }
+  .menu-toggle[aria-expanded="true"] span:last-child { transform: translateY(-3.5px) rotate(-45deg); }
+  .site-nav { position: absolute; top: 70px; right: 0; left: 0; padding: 10px 6% 20px; display: none; align-items: stretch; gap: 0; background: var(--paper); box-shadow: 0 14px 18px rgba(32,52,44,.08); }
+  .site-nav.is-open { display: flex; flex-direction: column; }
+  .site-nav > a { padding: 12px 3px; }
+  .site-nav .nav-contact { margin-top: 5px; padding: 11px 13px; align-self: flex-start; }
+}
+
 /* =================================
    HOMORA CONTACT PAGE
 ================================= */
