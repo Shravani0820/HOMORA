@@ -7,6 +7,7 @@
     <meta name="description" content="Connect with HOMORA. Let's find the perfect place for your next chapter.">
  
     <title>Contact Us | HOMORA ESTATE</title>
+  <link rel="icon" type="image/png" href="favicon.png">
  
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -27,7 +28,7 @@
     <!-- NAVBAR -->
     <header class="site-header">
  
-        <a href="index1.html" class="brand">
+        <a href="index.html" class="brand">
             <span class="brand-logo" aria-hidden="true"></span>
             <span>HOMORA ESTATE</span>
         </a>
@@ -43,8 +44,8 @@
  
         </button>
  
-        <nav class="site-nav" id="primary-nav">
-            <a href="index1.html">Home</a>
+        <nav class="site-nav" id="primary-nav" aria-label="Main navigation">
+            <a href="index.html">Home</a>
             <a href="about1.html">About</a>
             <a href="menu.1.html">Properties</a>
             <a href="zone-intelligence.html">Zone Intelligence</a>
@@ -227,7 +228,9 @@
                             id="phone"
                             name="phone"
                             autocomplete="tel"
-                            placeholder="Your contact number">
+                            placeholder="Your contact number"
+                            pattern="[0-9+\(\)\- ]{7,20}"
+                            title="7 to 20 characters: digits, spaces, +, - or brackets">
  
                     </div>
  
@@ -325,7 +328,7 @@
     <!-- FOOTER -->
     <footer class="site-footer">
  
-        <a class="brand footer-brand" href="index1.html">
+        <a class="brand footer-brand" href="index.html">
             <span class="brand-logo" aria-hidden="true"></span>
             <span>HOMORA ESTATE</span>
         </a>
@@ -334,10 +337,10 @@
  
         <div class="footer-bottom">
  
-            <span>© 2026 HOMORA ESTATE</span>
+            <span>© <span data-year></span> HOMORA ESTATE</span>
  
             <nav aria-label="Footer navigation">
-                <a href="index1.html">Home</a>
+                <a href="index.html">Home</a>
                 <a href="about1.html">About</a>
                 <a href="menu.1.html">Properties</a>
                 <a href="contact1.html">Contact</a>

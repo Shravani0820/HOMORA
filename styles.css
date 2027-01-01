@@ -692,11 +692,7 @@ h2 { margin-bottom: 0; font-size: clamp(36px, 4vw, 52px); }
 /* BUTTON */
 
 .button-dark {
-    width: 100%;
     padding: 18px 25px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
     background: var(--navy);
     border: none;
     color: white;
@@ -706,6 +702,13 @@ h2 { margin-bottom: 0; font-size: clamp(36px, 4vw, 52px); }
     letter-spacing: 2px;
     cursor: pointer;
     transition: 0.3s ease;
+}
+
+.contact-form .button-dark {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
 .button-dark:hover {

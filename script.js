@@ -19,6 +19,15 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
+  if (menuToggle && navigation) {
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && navigation.classList.contains("is-open")) {
+        menuToggle.click();
+        menuToggle.focus();
+      }
+    });
+  }
+
   document.querySelectorAll("[data-year]").forEach((year) => {
     year.textContent = String(new Date().getFullYear());
   });
@@ -52,6 +61,14 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const contactForm = document.querySelector(".contact-form");
   if (contactForm) {
+    // "required" alone accepts a value made only of spaces.
+    contactForm.querySelectorAll("#name, #message").forEach((field) => {
+      field.addEventListener("input", () => {
+        const blank = field.value !== "" && field.value.trim() === "";
+        field.setCustomValidity(blank ? "Please enter some text." : "");
+      });
+    });
+
     contactForm.addEventListener("submit", (event) => {
       event.preventDefault();
       const status = contactForm.querySelector(".form-status");
