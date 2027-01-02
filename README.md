@@ -33,7 +33,9 @@ locations are hard to compare.
 3. Run index.html in your browser.
 
 ## link:
-to be pasted.
+https://shravani0820.github.io/HOMORA/
+OR
+https://homora-seven.vercel.app/
 
 ## Disclaimer:
 Property details, prices and zone labels are illustrative .
